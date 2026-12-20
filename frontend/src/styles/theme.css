@@ -1,0 +1,52 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 500 15px/1.55 "Plus Jakarta Sans Variable", sans-serif; }
+.app {
+    color-scheme: dark;
+    --bg: #090e1c;
+    --surface: #11192b;
+    --line: #25314a;
+    --ink: #f2f5ff;
+    --muted: #a0adc5;
+    --accent: #79adff;
+    --soft: #192f55;
+    --like: #ff799f;
+    --radius: 18px;
+    --space: 20px;
+    min-height: 100dvh;
+    color: var(--ink);
+    background: var(--bg);
+}
+.app[data-theme="light"] {
+    color-scheme: light;
+    --bg: #f3f6fc;
+    --surface: white;
+    --line: #dbe2ef;
+    --ink: #12203c;
+    --muted: #58657e;
+    --accent: #174dd2;
+    --soft: #e5eeff;
+    --like: #bf1850;
+}
+button, input, textarea { font: inherit; color: inherit; background: none; border: none; min-width: 0; padding: 0; }
+button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 650; cursor: pointer; min-height: 40px; }
+button:hover { color: var(--accent); }
+button:disabled { opacity: .65; cursor: default; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.primary { color: white; background: #245ee8; border-radius: 99px; padding: 0 20px; }
+.primary:hover { color: white; background: #184aca; }
+svg { width: 20px; height: 20px; flex: none; }
+::placeholder, small { color: var(--muted); }
+small { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.row, .identity, .bar, .search, .filters { display: flex; align-items: center; gap: 12px; }
+.avatar { display: grid; place-items: center; flex: none; width: 42px; height: 42px; border-radius: 50%; background: linear-gradient(135deg,#3577fb,#6939c2); color: white; font-weight: 800; }
+.skip { position: fixed; top: 8px; left: 8px; z-index: 5; padding: 10px; background: var(--surface); transform: translateY(-150%); }
+.skip:focus { transform: none; }
+main:focus { outline: none; }
+button, a { touch-action: manipulation; }
+button:disabled { cursor: default; }
+img.avatar { object-fit: cover; }
+@media (max-width: 760px) {
+    html { scroll-padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+    input, .search input, .thread input { font-size: 16px; }
+    .account { display: inline-flex; align-items: center; min-height: 44px; }
+}

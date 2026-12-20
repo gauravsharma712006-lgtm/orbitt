@@ -1,0 +1,15 @@
+.thread { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 6px; }
+.thread ul { list-style: none; padding: 0; margin: 0; }
+.thread li { display: flex; gap: 10px; margin-bottom: 12px; }
+.thread .avatar { width: 32px; height: 32px; font-size: 13px; }
+.bubble { min-width: 0; flex: 1; padding: 10px 14px; background: var(--bg); border-radius: 4px 16px 16px; }
+.comment-meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; font-size: 14px; overflow-wrap: anywhere; }
+.comment-meta time { font-size: 12px; color: var(--muted); }
+.comment-meta button { margin: -3px 0 -3px auto; min-height: 40px; width: 40px; color: var(--muted); }
+.comment-meta svg { width: 16px; }
+.thread p { margin: 4px 0 0; padding: 0; font-size: 14px; }
+.thread .confirm { flex-wrap: wrap; font-size: 13px; margin-top: 6px; }
+.confirm button:last-child, .comment-meta button:hover { color: var(--like); }
+.thread form { margin-top: 12px; gap: 8px; }
+.thread .primary { width: 42px; padding: 0; flex: none; }
+.thread > small { margin-bottom: 12px; }
